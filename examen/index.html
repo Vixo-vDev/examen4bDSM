@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>Examen Funated VGD</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Acerca de</a></li>
+            <li><a href="#">Servicios</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section class="textos">
+            <h2>Datos</h2>
+            <p class="mostrarNombre">Nombre:</p>
+            <p class="mostrarEmail">Correo electrónico:</p>
+            <p class="mostrarEdad">Edad:</p>
+            <p class="mostrarPais">Pais:</p>
+        </section>
+        <section class="formulario">
+            <h2>Formulario de Registro</h2>
+
+            <div>
+                <label for="nombreid">Nombre:</label>
+                <input type="text" class="nombre" id="nombreid" placeholder="Nombre Completo:" required>
+            </div>
+                
+            <div>
+                <label for="emailid">Correo Electrónico:</label>
+                <input type="email" class="email" id="emailid" placeholder="Correo electrónico:" required>
+            </div>
+
+            <div>
+                <label for="edadid">Edad:</label>
+                <input type="number" class="edad" id="edadid" placeholder="Edad:" min="1" max="99" required>
+            </div>
+
+            <div>
+                <label for="pais">País</label>
+                <select class="pais" id="pais" required>
+                    <option value="" disabled selected>Seleccione su país</option>
+                    <option value="México">México</option>
+                    <option value="Argentina">Argentina</option>
+                    <option value="Colombia">Colombia</option>
+                    <option value="Chile">Chile</option>
+                    <option value="Peru">Perú</option>
+                </select>
+            </div>
+                
+                <button type="submit" class="btnEnviar">Enviar</button>
+                <p class="mensaje"></p>
+        </section>
+    </main>
+    <script src="js/app.js"></script>
+    <footer>
+        <p>Derechos reservados a Heroic Studios</p>
+    </footer>
+</body>
+</html>
